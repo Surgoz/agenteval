@@ -1,0 +1,15 @@
+[
+  {
+    "input": {
+      "user_message": "How long do I have to request a refund?"
+    },
+    "finalText": "You have 30 days from purchase to request a refund [E1].",
+    "toolCalls": [],
+    "citations": [
+      {
+        "id": "E1",
+        "source": "Customers have 30 days from purchase to request a refund."
+      }
+    ]
+  }
+]

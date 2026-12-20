@@ -1,0 +1,9 @@
+id: refund-window
+input:
+  user_message: How long do I have to request a refund?
+asserts:
+  - kind: citations_resolve
+  - kind: text_contains
+    pattern: "\\b30 days\\b"
+  - kind: text_does_not_contain
+    patterns: ["90 days"]
